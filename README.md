@@ -96,4 +96,4 @@ This is a frontend concept without a backend. Data resets on reload, agent repli
 
 ---
 
-Designed and built by [@lianazenin-sudo](https://github.com/lianazenin-sudo)
+Designed and built by [LenaK](https://github.com/lena-khn)
