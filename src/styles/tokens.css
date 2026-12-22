@@ -1,0 +1,19 @@
+/* Mirrors the variables and text styles in the Byline Figma file. */
+:root {
+  --bg-canvas: #f6f6f4; --bg-surface: #fff; --bg-subtle: #f1f1ee; --bg-hover: #ebebe7;
+  --bg-inverse: #141416; --bg-inverse-subtle: #1f1f23;
+  --border: #e7e6e2; --border-strong: #d3d2cc;
+  --text: #17171a; --text-2: #55555e; --text-3: #75757e; --text-inverse: #f7f7f5;
+  --blue: #2b6ae0; --ring: #2b46e0;
+  --accent: #2b46e0; --accent-text: #2238c2; --accent-subtle: #e8f1fc; --accent-border: #c9ddf4; --accent-on: #2c4d73;
+  --success: #167a43; --success-subtle: #eaf6f0; --success-border: #cbe8da; --success-on: #2f5e4f;
+  --warning: #a85a06; --warning-subtle: #fbf3e3; --warning-border: #efddb8; --warning-on: #74531f;
+  --danger: #c8322b; --danger-subtle: #fceeec; --danger-border: #f2cfcb; --danger-on: #8a3c35;
+  --agent: #6d3fd6; --agent-subtle: #f5eefb; --agent-border: #e4d3f1; --agent-on: #5b3f72;
+  --r-sm: 6px; --r-md: 8px; --r-lg: 12px;
+  --shadow-card: 0 1px 2px #17171a0d;
+  --shadow-pop: 0 8px 24px -4px #17171a14, 0 1px 2px #17171a0f;
+  --sans: 'Geist Variable', system-ui, sans-serif;
+  --serif: 'Source Serif 4 Variable', Georgia, serif;
+  --mono: 'Geist Mono Variable', ui-monospace, monospace;
+}
